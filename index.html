@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Man Computer Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="program">
+        <textarea id="code" spellcheck="false"></textarea>
+        <button type="button" id="run" onclick="run()">Run</button>
+    </div>
+    <div id="simulation">
+        <div id="registers_and_memory">
+            <div id="CPU">
+                <div id="registers">
+                    <div id="pc" class="cell"></div>
+                    <div id="mdr" class="cell"></div>
+                    <div id="cir" class="cell"></div>
+                    <div id="mar" class="cell"></div>
+                </div>
+                <div class="seperator"></div>  
+                <div id="accumulator" class="cell"></div>
+                <div class="seperator"></div>
+                <div id="io">
+                    <div id="input" class="cell"></div>
+                    <div id="output" class="cell"></div>
+                </div>                
+            </div>
+            <div class="seperator"></div>
+            <div id="memory"></div>
+        </div>
+        <textarea id="console" readonly></textarea>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

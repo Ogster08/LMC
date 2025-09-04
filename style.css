@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    grid-template-columns: 30% 70%;
+    height: 100vh;
+}
+
+textarea{
+    resize: none;
+}
+
+input:invalid {
+    color: red;
+}
+
+#program{
+    display: grid;
+    grid-template-rows: 80% 20%;
+    background-color: #0B192C;
+} 
+
+#code {
+    font-size: 1.5vw;
+    overflow-wrap: normal;
+    white-space: nowrap;
+    overflow-x: hidden scroll;
+    background-color: #1E3E62;
+    color: #CDFFE8;
+    padding: 0.5vw;
+    text-transform: uppercase;
+}
+
+#run {
+    background-color: #1E3E62;
+    color: #CDFFE8;
+    font-size: 1.5vw;
+    border-radius: 20px;
+    cursor: pointer;
+    margin: 10px
+}
+
+#simulation{
+    display: grid;
+    grid-template-rows: 65% 35%;
+}
+
+#registers_and_memory{
+    display: grid;
+    grid-template-columns: 40% 0% 60%;
+}
+
+#CPU {
+    display: grid;
+    grid-template-rows: 50% 0% 25% 0% 25%;
+    background-color: #0B192C;
+    place-items: center;
+}
+
+#CPU .cell{
+    background-color: #0B192C;
+    align-items: center;
+    display: grid;
+    grid-template-columns: auto;
+    margin: 8%
+}
+
+#CPU input{
+    margin-top: auto;
+    border: solid medium #000000;
+    border-radius: 10px;
+    background-color: #1E3E62;
+    color: #CDFFE8;
+    text-align: center;
+    font-size: 2rem;
+
+}
+
+#CPU span{
+    text-align: center;
+    color: #FF6500;
+}
+
+#registers {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    grid-template-rows: 50% 50%;
+}
+
+#accumulator{
+    width: 50%;
+}
+
+#io{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    width: 100%;
+}
+
+.seperator{
+    box-sizing: content-box;
+    position: relative;
+    border: solid #FF6500;
+    border-width: 1px;
+    border-radius: 3px;
+    width: 100%;
+}
+
+#memory {
+    display: grid;
+    grid-template-columns: repeat(10, auto);
+    font-weight: bolder;
+    background-color: #0B192C;
+    padding: 7px;
+    padding-left: 0px;
+}
+
+.cell {
+    display: grid;
+    grid-template-columns: auto;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.cell > span{
+    text-align: center;
+    font-family: monospace;
+    font-size: 0.9rem;
+    color: #FF6500;
+}
+
+.cell > input{
+    text-align: center;
+    position: relative;
+    font-family: monospace;
+    font-size: 1.1rem;
+    background-color: #1E3E62;
+    color: #CDFFE8;
+    border: medium solid #000000;
+    border-radius: 0.2rem;
+    border-width: 0.175rem;
+
+}
+
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}  
+
+#console{
+    background-color: #0B192C;
+    height: 100%;
+    width: 100%;
+    color: white;
+    font-size: 3rem;
+}
